@@ -1,5 +1,18 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo.svg" width="110" alt="Cadrex Dashboard">
+  <a href="https://soul23.mx">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_wh.png">
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png">
+      <img
+        src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png"
+        width="110"
+        alt="Soul:23">
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">Cadrex — Sistema de Gestión Operativa</h1>
@@ -9,15 +22,21 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.12-3a3a3a?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Flask-3a3a3a?style=flat-square&logo=flask&logoColor=white" alt="Flask">
-  <img src="https://img.shields.io/badge/MySQL-8.4-3a3a3a?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/Docker-3a3a3a?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Coolify-3a3a3a?style=flat-square&logo=coolify&logoColor=white" alt="Coolify">
-  <img src="https://img.shields.io/badge/PWA-3a3a3a?style=flat-square&logo=pwa&logoColor=white" alt="PWA">
+  <img src="https://img.shields.io/badge/Python-3a3a3a?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Flask-3a3a3a?style=flat-square&logo=flask&logoColor=white">
+  <img src="https://img.shields.io/badge/MySQL-3a3a3a?style=flat-square&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-3a3a3a?style=flat-square&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/Coolify-3a3a3a?style=flat-square&logo=coolify&logoColor=white">
+  <img src="https://img.shields.io/badge/PWA-3a3a3a?style=flat-square&logo=pwa&logoColor=white">
 </p>
 
 ---
+
+## Description
+
+Sistema de gestión operativa para Cadrex: dashboard de producción, KPIs de ensamble, control de fixtures, kanban operativo y pipeline de datos estructurados, desplegado con PWA.
+
+Construido con Python 3.12, Flask, MySQL 8.4 y Docker, listo para Coolify.
 
 ## Propósito
 
