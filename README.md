@@ -17,6 +17,9 @@
 
 <h1 align="center">Cadrex — Sistema de Gestión Operativa</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   Dashboard de producción, KPIs de ensamble, control de fixtures, kanban operativo y pipeline de datos estructurados.
 </p>
